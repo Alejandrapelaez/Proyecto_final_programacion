@@ -1,0 +1,16 @@
+Proyecto_final_programacion/
+│
+├── data/
+│   └── items.csv
+│
+├── resultados/
+│
+├── main.py
+├── limpieza.py
+├── estadisticas.py
+├── analisis.py
+├── graficos.py
+├── excepciones.py
+│
+├── README.md
+└── requirements.txt
