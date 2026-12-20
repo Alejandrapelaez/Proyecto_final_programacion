@@ -9,7 +9,8 @@ def imputar(df):
             if columna in ["stackSize", "value", "weight"]:
                 df[columna] = df[columna].fillna(df[columna].mean())
             else:
-                df[columna] = df[columna].fillna(df[columna].mode()[0])
+                moda = df[columna].value_counts().index[0]
+                df[columna] = df[columna].fillna(moda)
     return df
 def media(datos):
     suma = 0
@@ -17,7 +18,7 @@ def media(datos):
         suma = suma + valor
     return suma / len(datos)
 def mediana(datos):
-    datos = sorted(datos)
+    datos = np.sort(datos)
     n = len(datos)
     if n % 2 == 0:
         return (datos[n // 2 - 1] + datos[n // 2]) / 2
